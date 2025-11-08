@@ -1,0 +1,31 @@
+# Environments
+.env
+.venv
+venv
+env/
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDEs and editors
+.idea/
+.vscode/
+.idx/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Data files (uncomment if you want to ignore them)
+# *.csv
+# *.json
+# trade_history.csv
+
+# Firebase
+firebase.json
+.firebaserc
